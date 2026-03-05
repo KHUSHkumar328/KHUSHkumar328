@@ -10,7 +10,6 @@ Computational physics researcher focusing on high-energy particle simulations, h
 
 ### Tech Stack & Compute
 * **Physics Frameworks:** Geant4, Geant4-DNA
-* **Compute Hardware:** NVIDIA DGX-1
 * **Embedded Systems:** Tang Nano 9K FPGA (Gowin IDE), Arduino Mega
 * **Languages:** C++, C, Verilog
 * **Tools:** Git, Linux Terminal

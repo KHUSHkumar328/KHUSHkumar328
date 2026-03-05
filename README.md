@@ -1,16 +1,16 @@
-## Hi there 👋
+# Khush Kumar
+**Undergraduate Engineering Student @ Dayalbagh Educational Institute**
 
-<!--
-**KHUSHkumar328/KHUSHkumar328** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computational physics researcher focusing on high-energy particle simulations, hardware logic, and cosmic ray detection.
 
-Here are some ideas to get you started:
+### Current Research & Projects
+* **DEASA (Dayalbagh Educational Air Shower Array):** Developing a 12-channel cosmic ray detector array utilizing a Tang Nano 9K FPGA for high-speed logic and Arduino Mega for peak-hold measurements.
+* **TIFR Internship:** Working on the GRAPES-3 experiment.
+* **Astrobiology Simulations:** Executing Monte Carlo simulations via Geant4 and Geant4-DNA to study the effects of the Martian atmosphere on human cells.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack & Compute
+* **Physics Frameworks:** Geant4, Geant4-DNA
+* **Compute Hardware:** NVIDIA DGX-1
+* **Embedded Systems:** Tang Nano 9K FPGA (Gowin IDE), Arduino Mega
+* **Languages:** C++, C, Verilog
+* **Tools:** Git, Linux Terminal
